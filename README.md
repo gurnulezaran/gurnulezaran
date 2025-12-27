@@ -1,5 +1,5 @@
 # 💫 About Me:
-Ex- Intern - Meril Life Science.LTD<br>Looking For Front-End Roles<br>Enthusiastic For AI-ML<br>
+Ex- Intern - Meril Life Science Ltd.<br>Looking For Front-End Roles<br>Enthusiastic For AI-ML<br>
 
 
 ## 🌐 Socials:
